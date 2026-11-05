@@ -1,0 +1,531 @@
+<title>BuildWright Stack Pitch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+
+<style>
+  :root {
+    --ground: #fafafa;
+    --surface: #ffffff;
+    --surface-sunk: #f4f4f5;
+    --hairline: #e4e4e7;
+    --hairline-strong: #d4d4d8;
+    --ink: #18181b;
+    --ink-soft: #3f3f46;
+    --muted: #52525b;
+    --faint: #71717a;
+    --accent: #a86f08;
+    --accent-bright: #c8870e;
+    --accent-wash: rgba(200, 135, 14, 0.09);
+    --danger: #b91c1c;
+    --danger-wash: rgba(185, 28, 28, 0.07);
+    --good: #15803d;
+
+    --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #09090b;
+      --surface: #131316;
+      --surface-sunk: #1c1c20;
+      --hairline: #27272a;
+      --hairline-strong: #3f3f46;
+      --ink: #fafafa;
+      --ink-soft: #e4e4e7;
+      --muted: #a1a1aa;
+      --faint: #71717a;
+      --accent: #e0a52a;
+      --accent-bright: #c8870e;
+      --accent-wash: rgba(200, 135, 14, 0.13);
+      --danger: #f87171;
+      --danger-wash: rgba(248, 113, 113, 0.09);
+      --good: #4ade80;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground: #09090b;
+    --surface: #131316;
+    --surface-sunk: #1c1c20;
+    --hairline: #27272a;
+    --hairline-strong: #3f3f46;
+    --ink: #fafafa;
+    --ink-soft: #e4e4e7;
+    --muted: #a1a1aa;
+    --faint: #71717a;
+    --accent: #e0a52a;
+    --accent-bright: #c8870e;
+    --accent-wash: rgba(200, 135, 14, 0.13);
+    --danger: #f87171;
+    --danger-wash: rgba(248, 113, 113, 0.09);
+    --good: #4ade80;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .sheet {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 24px 96px;
+  }
+
+  /* ---------- sticky opener bar ---------- */
+
+  .bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--ground);
+    border-bottom: 1px solid var(--hairline);
+  }
+
+  .bar-inner {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 14px 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .bar-eyebrow {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--faint);
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+  }
+
+  .bar-eyebrow b {
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .bar-line {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    text-wrap: pretty;
+  }
+
+  /* ---------- masthead ---------- */
+
+  .masthead {
+    padding: 56px 0 8px;
+    border-bottom: 1px solid var(--hairline);
+  }
+
+  h1 {
+    font-size: clamp(34px, 6vw, 46px);
+    font-weight: 700;
+    letter-spacing: -0.033em;
+    line-height: 1.05;
+    margin: 0 0 14px;
+    text-wrap: balance;
+  }
+
+  .standfirst {
+    font-size: 17px;
+    color: var(--muted);
+    margin: 0 0 34px;
+    max-width: 62ch;
+    text-wrap: pretty;
+  }
+
+  .rule-note {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    color: var(--faint);
+    padding-bottom: 18px;
+  }
+
+  /* ---------- sections ---------- */
+
+  section { padding-top: 52px; }
+
+  h2 {
+    font-size: 12px;
+    font-family: var(--mono);
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 22px;
+  }
+
+  h3 {
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.018em;
+    line-height: 1.3;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  p { margin: 0 0 16px; max-width: 66ch; text-wrap: pretty; }
+  p:last-child { margin-bottom: 0; }
+
+  /* ---------- the spoken line: what you actually say ---------- */
+
+  .say {
+    border-left: 3px solid var(--accent-bright);
+    background: var(--accent-wash);
+    padding: 20px 24px;
+    border-radius: 0 4px 4px 0;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: -0.011em;
+    text-wrap: pretty;
+  }
+
+  .say-after {
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  .say-after strong { color: var(--ink); font-weight: 600; }
+
+  /* ---------- objection blocks ---------- */
+
+  .objections {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .obj {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 6px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .obj-head {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+
+  .obj-answer {
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    border-left: 2px solid var(--accent-bright);
+    padding-left: 16px;
+    text-wrap: pretty;
+  }
+
+  /* proof: facts you cite, in the data voice */
+
+  .proof {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .proof li {
+    display: grid;
+    grid-template-columns: 12px 1fr;
+    gap: 10px;
+  }
+
+  .proof li::before {
+    content: "→";
+    color: var(--accent);
+  }
+
+  .proof b { color: var(--ink); font-weight: 500; }
+
+  /* ---------- landmines ---------- */
+
+  .mines {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .mine {
+    border-left: 3px solid var(--danger);
+    background: var(--danger-wash);
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .mine:first-child { border-radius: 0 4px 0 0; }
+  .mine:last-child { border-radius: 0 0 4px 0; }
+
+  .mine-what {
+    font-size: 15.5px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+
+  .mine-why {
+    font-size: 14.5px;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+
+  .mine-why em { color: var(--ink-soft); font-style: normal; font-weight: 500; }
+
+  /* ---------- spec appendix ---------- */
+
+  .specs {
+    border-top: 1px solid var(--hairline);
+  }
+
+  .spec-row {
+    display: grid;
+    grid-template-columns: 168px 1fr;
+    gap: 20px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--hairline);
+    align-items: baseline;
+  }
+
+  .spec-key {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+
+  .spec-val {
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .spec-val b {
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  /* ---------- closing ---------- */
+
+  .closer {
+    margin-top: 56px;
+    padding: 28px 0 0;
+    border-top: 2px solid var(--ink);
+  }
+
+  .closer h3 { margin-bottom: 14px; }
+
+  .closer p { font-size: 16.5px; color: var(--ink-soft); }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    color: var(--faint);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+  }
+
+  @media (max-width: 620px) {
+    .spec-row { grid-template-columns: 1fr; gap: 5px; }
+    .say { font-size: 17px; padding: 17px 19px; }
+    .bar-line { font-size: 14px; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-bright);
+    outline-offset: 3px;
+  }
+</style>
+
+<div class="bar">
+  <div class="bar-inner">
+    <div class="bar-eyebrow"><b>Say first</b> <span>&mdash; the only line you need in the room</span></div>
+    <div class="bar-line">Java/Quarkus platform on Postgres and Neo4j that runs autonomous support agents <em>inside your cloud</em>. Model&#8209;agnostic &mdash; Claude, OpenAI, or Bedrock. Tenant isolation enforced in the database layer, not in application code.</div>
+  </div>
+</div>
+
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>Describing the stack without losing the room</h1>
+    <p class="standfirst">Nobody buys a stack. The stack&rsquo;s only job is to clear objections &mdash; so lead with the outcome and let them pull the technology out of you. Everything below is verified against the repo at v5.0.0.0.</p>
+    <div class="rule-note">RULE OF THUMB &mdash; VOLUNTEERED INTERNALS READ AS INSECURITY. ANSWER, THEN STOP.</div>
+  </header>
+
+  <section>
+    <h2>The opener</h2>
+    <div class="say">&ldquo;BuildWright runs autonomous support agents inside your own cloud. Java and Quarkus on Postgres and Neo4j, model&#8209;agnostic across Claude, OpenAI and Bedrock &mdash; and tenant isolation is enforced at the database layer, not by convention in application code.&rdquo;</div>
+    <p class="say-after">Then stop talking. If they want more, they will ask &mdash; and what they ask tells you which of the three questions below you are actually in.</p>
+  </section>
+
+  <section>
+    <h2>The three questions the stack exists to answer</h2>
+    <div class="objections">
+
+      <article class="obj">
+        <div class="obj-head">
+          <span class="tag">They ask</span>
+          <h3>&ldquo;Where does our data go?&rdquo;</h3>
+        </div>
+        <div>
+          <span class="tag">You answer</span>
+          <div class="obj-answer" style="margin-top:8px">It deploys into your AWS account. And multi&#8209;tenant isolation isn&rsquo;t a code&#8209;review convention with us &mdash; it&rsquo;s a compile&#8209;time gate. A query that could cross tenants fails the build.</div>
+        </div>
+        <div>
+          <span class="tag">You prove</span>
+          <ul class="proof" style="margin-top:8px">
+            <li><span>Isolation enforced by <b>Hibernate @Filter</b> at the persistence layer, backed by architecture tests that fail CI on violation</span></li>
+            <li><span>Permission&#8209;based RBAC &mdash; <b>573 of 577</b> API methods carry an explicit permission check</span></li>
+            <li><span><b>OpenTofu</b> modules ship with the product: networking, compute, database, secrets, monitoring, compliance</span></li>
+            <li><span>Docker Compose path for a POC; ECS + RDS for production</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="obj">
+        <div class="obj-head">
+          <span class="tag">They ask</span>
+          <h3>&ldquo;Are we locked into one AI vendor?&rdquo;</h3>
+        </div>
+        <div>
+          <span class="tag">You answer</span>
+          <div class="obj-answer" style="margin-top:8px">Your model choice is configuration, not a rewrite. Providers sit behind an interface and are selectable per agent &mdash; including embeddings, which can run entirely local so your vectors never touch a third&#8209;party API.</div>
+        </div>
+        <div>
+          <span class="tag">You prove</span>
+          <ul class="proof" style="margin-top:8px">
+            <li><span>Anthropic <b>Claude</b>, <b>OpenAI</b>, and <b>AWS Bedrock</b> today, via a plugin SPI</span></li>
+            <li><span>Pluggable embedding providers with a <b>local</b> option &mdash; the answer for regulated data</span></li>
+            <li><span>Speech in and out (STT/TTS) on the same provider abstraction</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="obj">
+        <div class="obj-head">
+          <span class="tag">They ask</span>
+          <h3>&ldquo;Will it fit how we already work?&rdquo;</h3>
+        </div>
+        <div>
+          <span class="tag">You answer</span>
+          <div class="obj-answer" style="margin-top:8px">Twelve channels ship natively, and a new one is an interface implementation rather than a fork. Agents meet your team where the work already happens.</div>
+        </div>
+        <div>
+          <span class="tag">You prove</span>
+          <ul class="proof" style="margin-top:8px">
+            <li><span><b>Slack</b>, <b>Teams</b>, <b>Jira</b>, Discord, Telegram, WhatsApp, Google&nbsp;Chat, Mattermost, Matrix, IRC, embedded web widget, generic webhook</span></li>
+            <li><span>Plugin SDK exposes the same SPI we use ourselves &mdash; no privileged internal path</span></li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>If a platform engineer is in the room</h2>
+    <p>Java&nbsp;21 on Quarkus with virtual threads &mdash; fast boot, low memory footprint, native&#8209;image builds, and the concurrency profile you want when thousands of agent conversations stay open for hours. Postgres with pgvector handles retrieval; Neo4j holds the knowledge graph relating customers, tickets and code. React&nbsp;19 front end talking JSON&#8209;RPC over a WebSocket.</p>
+    <p>That is the whole two&#8209;minute version. Do not open with virtual threads or Neo4j &mdash; those are answers, not openers.</p>
+  </section>
+
+  <section>
+    <h2>Landmines &mdash; do not say these</h2>
+    <div class="mines">
+      <div class="mine">
+        <div class="mine-what">&ldquo;SOC 2 compliant&rdquo;</div>
+        <div class="mine-why">You have a compliance <em>module</em> in Terraform. Say <em>&ldquo;built to support SOC 2 controls&rdquo;</em> instead. One security reviewer catches the overclaim and the deal is gone.</div>
+      </div>
+      <div class="mine">
+        <div class="mine-what">&ldquo;AI&#8209;powered&rdquo; / &ldquo;cutting&#8209;edge&rdquo;</div>
+        <div class="mine-why">Boring&#8209;and&#8209;specific outsells exciting&#8209;and&#8209;vague to technical buyers. Every competitor has already said this sentence to them this month.</div>
+      </div>
+      <div class="mine">
+        <div class="mine-what">The internal maturity map</div>
+        <div class="mine-why">Six concept areas are BETA, two are ALPHA. Don&rsquo;t volunteer it. If they ask what&rsquo;s newest, name it honestly and pivot to the live pilot &mdash; the credibility is worth more than the feature.</div>
+      </div>
+      <div class="mine">
+        <div class="mine-what">Leading with the architecture</div>
+        <div class="mine-why">Neo4j, virtual threads, the module graph. Volunteering internals before you&rsquo;re asked reads as insecurity about the product.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="specs-section">
+    <h2>Facts you can cite verbatim</h2>
+    <div class="specs">
+      <div class="spec-row"><div class="spec-key">Version</div><div class="spec-val"><b>5.0.0.0</b></div></div>
+      <div class="spec-row"><div class="spec-key">Runtime</div><div class="spec-val">Java <b>21</b> &middot; Quarkus <b>3.17.5</b> &middot; virtual threads &middot; native image</div></div>
+      <div class="spec-row"><div class="spec-key">Data</div><div class="spec-val">PostgreSQL + pgvector &middot; Neo4j &middot; Flyway migrations V1&ndash;V194</div></div>
+      <div class="spec-row"><div class="spec-key">Front end</div><div class="spec-val">React <b>19</b> &middot; TypeScript <b>5.7</b> &middot; Vite <b>6</b> &middot; Tailwind</div></div>
+      <div class="spec-row"><div class="spec-key">API</div><div class="spec-val"><b>577</b> RPC methods &middot; <b>573</b> with permission checks &middot; JSON&#8209;RPC over WebSocket</div></div>
+      <div class="spec-row"><div class="spec-key">Model providers</div><div class="spec-val">Claude &middot; OpenAI &middot; AWS Bedrock &middot; pluggable + local embeddings</div></div>
+      <div class="spec-row"><div class="spec-key">Channels</div><div class="spec-val"><b>12</b> native, plugin SPI for more</div></div>
+      <div class="spec-row"><div class="spec-key">Data model</div><div class="spec-val"><b>171</b> entities &middot; <b>156</b> tenant&#8209;filtered &middot; <b>188</b> tables</div></div>
+      <div class="spec-row"><div class="spec-key">Deployment</div><div class="spec-val">Your AWS account via OpenTofu (ECS + RDS) &middot; Docker Compose for POC</div></div>
+      <div class="spec-row"><div class="spec-key">Scale of build</div><div class="spec-val"><b>17</b> modules &middot; ~<b>520,000</b> lines &middot; ~<b>2,500</b> Java files</div></div>
+    </div>
+  </section>
+
+  <div class="closer">
+    <h3>The one thing to make memorable</h3>
+    <p>Most AI startups selling into the enterprise have tenant separation as a code convention &mdash; one bad pull request away from a breach. Yours fails the build. That is the differentiator on this page; everything else is table stakes dressed up in version numbers.</p>
+  </div>
+
+  <footer>
+    <span>BUILDWRIGHT GTM</span>
+    <span>SALES ENABLEMENT</span>
+    <span>VERIFIED AGAINST REPO v5.0.0.0</span>
+  </footer>
+
+</div>

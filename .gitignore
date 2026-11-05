@@ -1,0 +1,31 @@
+# OAuth credentials
+credentials.json
+token.json
+
+# GTM playbook config (contains API keys)
+config/gtm-playbook.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Cursor
+.cursor/mcp.json
+.gstack/
+
+# Google Drive upload temp dir
+.tmp.driveupload/

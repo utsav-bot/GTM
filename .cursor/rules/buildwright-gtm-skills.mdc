@@ -1,0 +1,39 @@
+---
+description: Routes GTM document generation requests to the correct skill. Triggered when user asks to create, write, generate, draft, or build any GTM artifact.
+globs:
+alwaysApply: false
+---
+
+# GTM Skill Router
+
+When the user asks to generate a GTM document, match their request to the appropriate skill below and follow its SKILL.md.
+
+## Routing Table
+
+| User intent (keywords) | Skill path | Template | Output directory |
+|------------------------|------------|----------|-----------------|
+| linkedin post, x post, tweet, daily content, content engine | `skills/content-engine/SKILL.md` | N/A (flywheel-driven) | `gtm/content/linkedin/` and `gtm/content/x/` |
+| blog post, article, thought leadership | `skills/write-blog-post/SKILL.md` | `templates/blog-post-template.md` | `gtm/content/` |
+| battle card, competitive card, vs | `skills/create-battle-card/SKILL.md` | `templates/battle-card-template.md` | `gtm/sales_enablement/` |
+| email sequence, nurture, outreach, drip | `skills/generate-email-sequence/SKILL.md` | `templates/email-sequence-template.md` | `gtm/campaigns/` |
+| case study, customer story, success story | `skills/build-case-study/SKILL.md` | `templates/case-study-template.md` | `gtm/content/` |
+| sales deck, pitch deck, presentation | `skills/draft-sales-deck/SKILL.md` | `templates/sales-deck-template.md` | `gtm/sales_enablement/` |
+| landing page, LP, web copy | `skills/write-landing-page/SKILL.md` | `templates/landing-page-template.md` | `gtm/campaigns/` |
+| launch plan, release plan, GA plan | `skills/create-launch-plan/SKILL.md` | `templates/launch-plan-template.md` | `gtm/product_marketing/` |
+| onboarding guide, getting started, welcome | `skills/build-onboarding-guide/SKILL.md` | `templates/onboarding-guide-template.md` | `gtm/customer_success/` |
+| solution brief, prospect brief, overview doc | `skills/create-solution-brief/SKILL.md` | `templates/solution-brief-template.md` | `gtm/sales_enablement/` |
+| GTM playbook, run playbook, go-to-market, outbound pipeline, sales motion, full GTM | `skills/run-gtm-playbook/SKILL.md` | N/A (operational playbook) | Pipeline Google Sheet |
+
+## Workflow
+
+1. Match the user's request to a row above
+2. Read the SKILL.md at the matched path
+3. Follow the skill's generation workflow exactly
+4. If no match, ask the user which document type they want
+
+## Conventions
+
+- Always read source documents from `docs/` at generation time — never hardcode content
+- Apply `buildwright-doc-style.mdc` for any customer-facing or formatted output
+- Name output files as `YYYY-MM-DD-slug.md` (e.g., `2026-03-20-investigation-bottleneck.md`)
+- Use BuildWright terminology consistently (see product docs for canonical terms)

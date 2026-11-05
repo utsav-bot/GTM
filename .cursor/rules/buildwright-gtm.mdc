@@ -1,0 +1,45 @@
+---
+description: Base rules for the BuildWright GTM project
+globs:
+alwaysApply: true
+---
+
+# BuildWright GTM - Project Rules
+
+## Project Overview
+
+BuildWright GTM is a SaaS Go-To-Market toolkit that combines:
+- **Document intake** (`docs/`) - Source materials that inform GTM strategy
+- **GTM workstreams** (`gtm/`) - Output artifacts organized by function
+- **Google Workspace integration** (`integrations/google/`) - Publish to Docs, Sheets, Slides
+- **Agent skills** (`skills/`) - Specialized capabilities built from source documents
+- **Templates** (`templates/`) - Reusable structures for GTM artifacts
+
+## Directory Conventions
+
+- Source/reference documents go in `docs/` subfolders
+- Generated GTM artifacts go in `gtm/` subfolders
+- Integration code goes in `integrations/`
+- Cursor skills go in `skills/<skill-name>/SKILL.md`
+- Reusable templates go in `templates/`
+
+## Code Conventions
+
+- Python integration code uses relative imports within packages
+- OAuth credentials (`credentials.json`, `token.json`) stay at project root and are gitignored
+- All Google API wrappers live under `integrations/google/`
+
+## GTM Content Guidelines
+
+- Always reference source documents from `docs/` when creating GTM content
+- Maintain consistency with positioning and messaging across all workstreams
+- Use templates from `templates/` when available
+- Tag outputs with the workstream and date
+
+## Building Skills & Rules
+
+When the user adds documents to `docs/`:
+1. Read and analyze the document content
+2. Extract key patterns, terminology, and frameworks
+3. Encode into a skill (`skills/<name>/SKILL.md`) or rule (`.cursor/rules/<name>.mdc`)
+4. Reference the source document path in the skill/rule for traceability

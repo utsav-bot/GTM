@@ -1,0 +1,129 @@
+---
+description: BuildWright professional document styling guide for Google Docs, Slides, and PDF exports. Apply when creating or formatting GTM documents, SOWs, proposals, or customer-facing materials.
+alwaysApply: false
+---
+
+# BuildWright Document Style Guide
+
+## Typography
+
+### Font Stack
+
+| Element | Font | Fallback | Weight | Size (pt) |
+|---------|------|----------|--------|-----------|
+| Document title (H1) | Montserrat | Arial | Bold (700) | 24 |
+| Section heading (H2) | Montserrat | Arial | SemiBold (600) | 18 |
+| Subsection heading (H3) | Montserrat | Arial | Medium (500) | 14 |
+| Sub-subsection (H4) | Montserrat | Arial | Medium (500) | 12 |
+| Body text | Source Sans Pro | Arial | Regular (400) | 11 |
+| Table header | Source Sans Pro | Arial | SemiBold (600) | 10 |
+| Table body | Source Sans Pro | Arial | Regular (400) | 10 |
+| Code / monospace | Roboto Mono | Courier New | Regular (400) | 9.5 |
+| Caption / footnote | Source Sans Pro | Arial | Italic (400i) | 9 |
+
+### Line Spacing
+
+- Body: 1.3 (space after paragraph: 8pt)
+- Headings: 1.15 (space before: 18pt for H2, 12pt for H3; space after: 6pt)
+- Table cells: 1.0 (2pt padding)
+- Code blocks: 1.2
+
+## Color Palette
+
+| Role | Name | Hex | RGB | Usage |
+|------|------|-----|-----|-------|
+| Primary | Navy | #1B2A4A | 27, 42, 74 | H1, H2 headings, section dividers |
+| Secondary | Steel Blue | #2E5EAA | 46, 94, 170 | H3 headings, hyperlinks, accents |
+| Body text | Charcoal | #333333 | 51, 51, 51 | Paragraphs, list items |
+| Muted text | Slate | #5A6A7A | 90, 106, 122 | Captions, footnotes, metadata |
+| Highlight | Amber | #E8A317 | 232, 163, 23 | Key metrics, callout numbers |
+| Success | Forest | #2E7D32 | 46, 125, 50 | Positive metrics, savings |
+| Warning | Rust | #C62828 | 198, 40, 40 | Risk indicators, critical items |
+| Table header bg | Ice | #E8EDF3 | 232, 237, 243 | Table header row background |
+| Table alt row | Snow | #F5F7FA | 245, 247, 250 | Alternating table row background |
+| Code bg | Smoke | #F4F4F4 | 244, 244, 244 | Code block background |
+| Border | Silver | #D0D5DD | 208, 213, 221 | Table borders, horizontal rules |
+
+## Document Structure
+
+### Page Setup
+- Margins: 1 inch all sides (72pt)
+- Page size: Letter (8.5" x 11")
+- Header: Company name left-aligned, page number right-aligned (9pt, Slate)
+- Footer: "Confidential" center-aligned (9pt, Slate italic)
+
+### Cover / Title Block
+- Title: H1 style, Navy
+- Subtitle fields (version, date, prepared for/by): Body font, Muted text
+- Horizontal rule below title block: 1.5pt, Silver
+
+### Section Formatting
+- H2 sections: Navy text, preceded by a thin horizontal rule (0.75pt Silver)
+- H3 subsections: Steel Blue text
+- Bullet lists: 18pt left indent, 9pt hanging indent, body font
+- Numbered lists: Same indent as bullets
+- Checkboxes: Render as `[ ]` in Roboto Mono inline with body text
+
+### Tables
+- Header row: Ice background, Source Sans Pro SemiBold, Navy text
+- Body rows: alternating white / Snow background
+- Borders: 0.5pt Silver on all cells
+- Cell padding: 4pt vertical, 6pt horizontal
+- Bold first column when it serves as a label
+
+### Code Blocks
+- Background: Smoke (#F4F4F4)
+- Font: Roboto Mono 9.5pt
+- Left border: 3pt Steel Blue accent bar
+- Padding: 8pt all sides
+
+### Callout / Highlight Boxes
+- Background: very light amber (#FFF8E1)
+- Left border: 3pt Amber bar
+- Body font, regular weight
+
+## Applying Styles in Google Docs API
+
+When building `batchUpdate` requests:
+
+```python
+STYLES = {
+    "HEADING_1": {
+        "font": "Montserrat", "size": 24, "bold": True,
+        "color": (27, 42, 74),
+    },
+    "HEADING_2": {
+        "font": "Montserrat", "size": 18, "bold": True,
+        "color": (27, 42, 74),
+    },
+    "HEADING_3": {
+        "font": "Montserrat", "size": 14, "bold": True,
+        "color": (46, 94, 170),
+    },
+    "NORMAL": {
+        "font": "Source Sans Pro", "size": 11, "bold": False,
+        "color": (51, 51, 51),
+    },
+    "CODE": {
+        "font": "Roboto Mono", "size": 9.5, "bold": False,
+        "color": (51, 51, 51), "bg": (244, 244, 244),
+    },
+    "TABLE_HEADER": {
+        "font": "Source Sans Pro", "size": 10, "bold": True,
+        "color": (27, 42, 74), "bg": (232, 237, 243),
+    },
+    "TABLE_BODY": {
+        "font": "Source Sans Pro", "size": 10, "bold": False,
+        "color": (51, 51, 51),
+    },
+}
+```
+
+## Brand Rules
+
+- Never use pure black (#000000) for body text; use Charcoal (#333333)
+- Headings always use Montserrat; body always uses Source Sans Pro
+- Monetary values and key metrics may use Amber (#E8A317) for emphasis
+- Customer names and product names in body text: bold, no color change
+- "BuildWright" always spelled as one word with capital B and W
+- "Confidential" classification in footer on every page of customer documents
