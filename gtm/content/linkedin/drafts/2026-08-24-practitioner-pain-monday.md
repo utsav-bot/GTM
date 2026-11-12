@@ -155,3 +155,4 @@ If the week needs the structural break instead, take B.
 
 **Customer lens (VP Customer Success).** A lands — it describes their Q3 accurately without telling them deflection was a mistake, which would put them on the defensive. C risks reading as an accusation that their metrics are dishonest.
 
+**Investor lens.** A is the strongest signal that BuildWright is early to a problem the market is actively creating for itself: every AI support deployment in 2026 manufactures more of the exact context loss BuildWright sells against.

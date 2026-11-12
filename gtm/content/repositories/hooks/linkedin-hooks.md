@@ -189,11 +189,37 @@ Related angles already in `ideas/_index.md`: "director with Claude", "config tab
 
 ---
 
+## From an AI DevCon talk by Lamis Mukta, Anthropic Applied AI (Nov 2026)
+
+Public talk on context engineering and memory. Named, credible source at an event: the same shape as the best post on record (the hospital story, 11,533 impressions).
+- Source: `docs/market/2026-11-12-ai-devcon-context-engineering-lamis-mukta.md` (verbatim quotes)
+
+### 27. The newest model doesn't know your organisation
+**Hook:** Anthropic's applied AI team said it plainly at AI DevCon: the newest model doesn't know what it takes to succeed in your organisation.
+**Reframe:** Lamis Mukta's point was that intelligence alone doesn't compound. Context does. In support, that context is how each customer is set up and what broke last time. A smarter model starts every ticket without it.
+**Pillar:** Contrarian Reframe · **Format:** story (talk at an event) · **Status:** fresh
+**Caution:** Quote only the verbatim lines in the source file. Tag Lamis Mukta.
+
+### 28. Better the second time
+**Hook:** An AI agent should be better at a task the second time it does it. Most aren't.
+**Reframe:** Anthropic reports agents with good memory get more accurate and cheaper on repeat tasks, because they've noted what went wrong. Support is the most repetitive investigation work there is, and most tools forget every ticket.
+**Pillar:** Investigation Tax · **Format:** bold claim · **Status:** fresh
+**Pairs with:** BuildWright's own measurement (relevant material roughly tripled on the next similar case), already used in fix-the-system-not-the-code.
+
+### 29. Who's allowed to change what the AI knows?
+**Hook:** One wrong lesson, written to the memory every agent reads, and every agent is wrong.
+**Reframe:** Anthropic's production rules for agent memory: version every change, record which session produced it, and keep organisation-wide knowledge read-only. In support, that's the difference between learning from one customer's ticket and teaching that customer's quirk to everyone.
+**Pillar:** Contrarian Reframe · **Format:** bold claim · **Status:** fresh
+**Audience note:** engineering leaders evaluating AI; good for Pochadri's channel too.
+
+---
+
 ## Use these first (ranked 2026-11-12 on performance data)
 
 Stories are the only format that has broken past ~1,900 impressions (see `gtm/content/linkedin/_index.md`). Pick from the story-shaped hooks first, then the bold claims.
 
 **Stories**
+0. **#27 The newest model doesn't know your organisation.** Timely, named source at an event, the format of the best post on record. Use this week.
 1. **#12 The demo they didn't like.** An origin story told in order: the demo, the VP's redirect, what changed.
 2. **#26 The server that called its vendor.** Industry history with a clear before and after.
 3. **#3 An afternoon and nine weeks.** A single ticket's journey from fix to customer.

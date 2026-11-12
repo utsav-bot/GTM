@@ -50,142 +50,29 @@ Always read source documents from `docs/` at generation time. Never hardcode con
 
 ---
 
-## Content Engine — Key Operating Rules
+## Content Engine — Essentials
 
-When running the content engine (`skills/content-engine/SKILL.md`), these rules apply. Read the full SKILL.md for complete detail — what follows are the rules dense enough to need fast recall.
+The full rules live in `skills/content-engine/SKILL.md`: source documents, research procedure, pillar rotation, voice guide, draft format, accuracy checks and the publish steps. Read it before drafting any post. Only the rules that must never be missed are repeated here.
 
-### Source Documents (read before drafting)
-- `gtm/sales_enablement/buildwright-solution-brief-saas.md` — Investigation Tax messaging, economics, proof points
-- `docs/product/product_hypothesis.md` — core thesis, 70/30 split
-- `docs/product/01_unspoken_insights.md` — outreach angles, reframes
-- `docs/product/04_weakest_links.md` — honest constraints (what not to overclaim)
-- `docs/forums/reddit_forum_threads.md` — practitioner language
-- `docs/competitive/competitor_landscape.md` — competitive positioning
+**Repositories to read and update every run**
+- `gtm/content/linkedin/_index.md`: Srikanth's post log with performance and a Format column. Check what has worked before choosing an angle.
+- `gtm/content/linkedin-pochadri/_index.md`: Pochadri's posts (technical, engineering audience).
+- `gtm/content/linkedin-company/_index.md`: company page (blog shares).
+- `gtm/content/repositories/hooks/linkedin-hooks.md`: opening lines from real calls and talks, ranked. Pick from here first.
+- `gtm/content/repositories/ideas/_index.md` and `signals/_index.md`: angles and research, with used/fresh status.
 
-### Content Repositories (read + update every run)
-- `gtm/content/repositories/signals/_index.md` — rolling signal log
-- `gtm/content/repositories/signals/daily/YYYY-MM-DD.md` — daily research brief
-- `gtm/content/repositories/ideas/_index.md` — angle catalog with used/fresh/exhausted status
-- `gtm/content/repositories/hooks/linkedin-hooks.md` — opening lines from customer and prospect calls, with reframe, pillar and status; pick from here before writing a new hook, and mark a hook `used` once published
-- `gtm/content/linkedin/_index.md` — Srikanth's personal profile post log with engagement tiers
-- `gtm/content/linkedin-company/_index.md` — BuildWright company page post log (primarily blog shares)
-- `gtm/content/x/_index.md` — same for X
+**What the data shows (34 posts logged, Nov 2026):** stories travel, frameworks don't. The top four posts are all stories (11,533 / 3,139 / 2,529 / 2,194 impressions); no argument-led post passed 1,900. Surprising openers reach ~53% out-of-network, thesis openers ~30%. Comments are the gap: 6 across 13 Sep–Oct posts.
 
-### Two-Channel LinkedIn Strategy
-- **Personal profile (Srikanth):** Daily pillar posts — conversational, founder-voice; no product walkthroughs, at most one BuildWright mention at the end
-- **Company page (BuildWright):** Blog posts, long-form thought leadership — company voice, can reference product, 1-2 posts/week
-- **Blog amplification:** When a blog goes live, company page posts the blog share. Srikanth writes a separate original post on his personal profile with his personal take (not a reshare). Link to buildwright.ai blog in comments. Two audiences, two framings, more reach.
+**Non-negotiables**
+- Lead with a story: a specific scene, person or event. A surprising one-line claim is second choice.
+- Close on a question the reader can answer from their own work, with nothing after it.
+- No numbered or bulleted listicles. No product walkthroughs. At most one BuildWright mention, at the end.
+- No links in the post body. No repeating a post's core point within three weeks.
+- No em dashes (max one per post), no emoji, never start with "I", max 3 hashtags at the end.
+- Cold reader test: every sentence must work for a VP Engineering who has never heard of Srikanth. Every "we" must have a clear referent.
+- Every statistic traces to a source in `docs/` or the signals log. Quotes are verbatim.
 
-### Pillar Rotation (5 posts/week)
-| Day | Pillar |
-|---|---|
-| Monday | Practitioner Pain |
-| Tuesday | Investigation Tax |
-| Wednesday | Build-in-Public |
-| Thursday | Contrarian Reframe |
-| Friday | Practitioner Pain or Investigation Tax |
-
-### Voice Rules (non-negotiable)
-
-**Post arc — every post follows this:**
-1. Hook: lead with a story by default. A specific scene, person or event, yours or borrowed ("A man was lying in a hospital bed..."). A surprising one-line claim is the second choice. Never "I've been thinking about...". A thesis stated as the opening line is the exception, not the norm.
-2. Tension: a conversation, pushback, or counterpoint. Name the person.
-3. Short paragraphs: 1-3 sentences max. One idea per paragraph.
-4. The reframe: the distinctly Srikanth take. The moment the post earns its existence.
-5. Close with a question the reader can answer from their own work ("What failure only showed up in production for you?"). Not "What do you think?", not rhetorical. Nothing after it: drop the sign-off line when the post ends on a question.
-
-**Sentence-level:**
-- Short sentences dominate. Rarely more than 15 words.
-- Declarative, not hedging. "AI is just a tool." Not "I think AI might be..."
-- Use "we" only when the referent is unambiguous. Prefer explicit subjects.
-- Name people and attribute ideas. Give credit.
-- Bold used sparingly for key phrases only. Never for structure.
-- **Em dashes are an AI tell. Avoid them.** Srikanth's natural separator is the period. Split thoughts with periods and fragments, not dashes. Max one per post, only if no cleaner option exists.
-
-**Cold reader test (run before every draft):**
-Read every sentence as a VP Engineering who doesn't follow Srikanth, has never seen his content, and is scrolling LinkedIn at 7:45 AM. Every subject must be explicit. No pronouns before their referent. No assumed shared context. No references treated as common knowledge.
-
-**"We" ambiguity check:**
-Every "we" must have an unambiguous referent. A cold reader defaults to "we" = the author's company (BuildWright). If the intended "we" is the industry or engineering as a discipline, replace with an explicit subject: "Engineering systematized..." not "We systematized..." When in doubt, name the subject.
-
-**Never:**
-- No emoji. Zero.
-- No "I'm excited to share" / "I'm thrilled" / performative openers.
-- No bullet-point or numbered listicles. Data: the three numbered-list posts in Sep–Oct 2026 were the three weakest (503, 704, 861 impressions) and the most in-network.
-- No hashtag spam. Max 3-4 at the very end.
-- No "follow me for more" / engagement bait.
-- No product walkthroughs. At most one BuildWright mention, at the end, after the story has earned it. (The best post on record, 11,533 impressions, named BuildWright once at the end. A post that explained the product's features got 743.)
-- No repeating a post's core point within three weeks. Followers have already seen it.
-- No "Here are 5 things I learned..."
-- Never starts with "I" as the first word.
-- No hollow motivational language.
-
-**What the data shows (33 posts logged, Nov 2026):** stories travel, frameworks don't. The top four posts are all stories (11,533 / 3,139 / 2,529 / 2,194); no argument-led post broke 1,900. Surprising openers reach ~53% out-of-network; thesis openers ~30%. Comments are the gap: 6 across 13 Sep–Oct posts. Full log: `gtm/content/linkedin/_index.md`.
-
-**LinkedIn constraints:**
-- 150-250 words typical. Contrarian Reframes: 80-120. Build-in-Public: up to 350.
-- First 2 lines must work before "see more." Write the hook first.
-- No links in post body — LinkedIn suppresses them. Say "link in comments."
-- Max 3 hashtags, end of post only.
-
-**X adaptation:**
-- Single tweet (default): distill to the single strongest sentence. Under 280 chars.
-- Thread: only if 3+ distinct points. First tweet is the hook. Max 5 tweets.
-- No hashtags on X unless trending and directly relevant.
-- Tone: faster, sharper, more conversational than LinkedIn.
-
-### Daily Research Procedure
-
-Before drafting, run daily research using WebSearch. Key sources:
-- Reddit: r/devops, r/sre, r/ExperiencedDevs, r/sysadmin, r/platformengineering
-- Hacker News
-- The Register, SRE Weekly, incident.io blog, InfoQ, Pragmatic Engineer, Lenny's Newsletter
-
-Save output to `gtm/content/repositories/signals/daily/YYYY-MM-DD.md`. Update `signals/_index.md` with one-line entries.
-
-### Draft Delivery Format
-
-```
-DRAFT [A/B/C]
-Pillar: [which pillar]
-Research source: [source link if research-driven]
-Hook strength: [why this hook works]
-
----
-
-LINKEDIN VERSION:
-
-[Full post text]
-
-Hashtags (optional): #X #Y
-Recommended posting time: [time]
-
----
-
-X VERSION:
-
-[Tweet or thread]
-
----
-```
-
-After all drafts, state which is strongest and one specific reason why.
-
-### Accuracy Checks (run before presenting any draft)
-1. Every statistic traces to a source doc in `docs/` or a Signal Repository entry.
-2. Quoted text is verbatim — no paraphrases in quotation marks.
-3. Names, titles, and companies are correctly attributed.
-4. Language signals when claims are illustrative vs. measured ("an engineer who..." vs "engineers waste...").
-5. Time-relative references are accurate at publish date.
-6. Cross-check against `docs/product/04_weakest_links.md` for overclaims.
-
-### After Founder Publishes
-1. Save selected draft to the appropriate published directory:
-   - Personal profile: `gtm/content/linkedin/published/YYYY-MM-DD-slug.md`
-   - Company page: `gtm/content/linkedin-company/published/YYYY-MM-DD-slug.md`
-   - X: `gtm/content/x/published/YYYY-MM-DD-slug.md`
-2. Update the corresponding platform `_index.md` files.
-3. Mark the angle as `used` in `gtm/content/repositories/ideas/_index.md`, and the hook as `used` in `gtm/content/repositories/hooks/linkedin-hooks.md` if one was used.
+**After a post is published:** save it to the platform's `published/` folder, add the row (with Format) to its `_index.md`, and mark the idea and hook `used`.
 
 ---
 
@@ -197,4 +84,4 @@ All output files: `YYYY-MM-DD-slug.md` (e.g., `2026-03-26-investigation-tax.md`)
 - "BuildWright" — one word, capital B and W. Always.
 - Primary competitor: **PlayerZero** (highest — same problem, same core use case; differs on segment, they are mid-market, BuildWright is Fortune 500 enterprise). Then Resolve AI (high), Devin and Factory AI (medium). Sierra and Decagon are large horizontal players; Pylon is ticketing/deflection; Resolve AI and incident.io sit on the adjacent observability layer.
 - TAM: $3-6B conservative
-- Proof points: HighRadius (enterprise pilot), iCertis (discovery)
+- Proof points: Unilog (paid customer, live since Sep 2026; 70% diagnosis accuracy gate crossed 2026-10-08), HighRadius (design partner; origin of the support focus), BrassRing (engineering team call 2026-11-06, trial under discussion)

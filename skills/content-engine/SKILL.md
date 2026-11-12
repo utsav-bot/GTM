@@ -119,6 +119,7 @@ gtm/content/
 │   │   └── YYYY-MM-DD-slug.md     # Final published text with performance frontmatter
 │   └── drafts/
 │       └── YYYY-MM-DD-slug.md     # Draft options presented to founder
+├── linkedin-pochadri/                 # Pochadri's posts (technical, engineering audience); _index.md + published/
 ├── linkedin-company/                  # BuildWright company page
 │   ├── _index.md                  # Published post log: date, title, type, source blog, impressions, tier
 │   ├── published/
