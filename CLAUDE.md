@@ -72,7 +72,7 @@ When running the content engine (`skills/content-engine/SKILL.md`), these rules 
 - `gtm/content/x/_index.md` — same for X
 
 ### Two-Channel LinkedIn Strategy
-- **Personal profile (Srikanth):** Daily pillar posts — conversational, founder-voice, never sells BuildWright
+- **Personal profile (Srikanth):** Daily pillar posts — conversational, founder-voice; no product walkthroughs, at most one BuildWright mention at the end
 - **Company page (BuildWright):** Blog posts, long-form thought leadership — company voice, can reference product, 1-2 posts/week
 - **Blog amplification:** When a blog goes live, company page posts the blog share. Srikanth writes a separate original post on his personal profile with his personal take (not a reshare). Link to buildwright.ai blog in comments. Two audiences, two framings, more reach.
 
@@ -88,11 +88,11 @@ When running the content engine (`skills/content-engine/SKILL.md`), these rules 
 ### Voice Rules (non-negotiable)
 
 **Post arc — every post follows this:**
-1. Hook: a known reference, surprising claim, or concrete observation. Never "I've been thinking about..." — lead with the idea.
+1. Hook: lead with a story by default. A specific scene, person or event, yours or borrowed ("A man was lying in a hospital bed..."). A surprising one-line claim is the second choice. Never "I've been thinking about...". A thesis stated as the opening line is the exception, not the norm.
 2. Tension: a conversation, pushback, or counterpoint. Name the person.
 3. Short paragraphs: 1-3 sentences max. One idea per paragraph.
 4. The reframe: the distinctly Srikanth take. The moment the post earns its existence.
-5. Close with a specific open question. Not "What do you think?" — something the reader actually wants to answer.
+5. Close with a question the reader can answer from their own work ("What failure only showed up in production for you?"). Not "What do you think?", not rhetorical. Nothing after it: drop the sign-off line when the post ends on a question.
 
 **Sentence-level:**
 - Short sentences dominate. Rarely more than 15 words.
@@ -111,13 +111,16 @@ Every "we" must have an unambiguous referent. A cold reader defaults to "we" = t
 **Never:**
 - No emoji. Zero.
 - No "I'm excited to share" / "I'm thrilled" / performative openers.
-- No bullet-point listicles.
+- No bullet-point or numbered listicles. Data: the three numbered-list posts in Sep–Oct 2026 were the three weakest (503, 704, 861 impressions) and the most in-network.
 - No hashtag spam. Max 3-4 at the very end.
 - No "follow me for more" / engagement bait.
-- No selling BuildWright in the post body. The post sells a way of thinking.
+- No product walkthroughs. At most one BuildWright mention, at the end, after the story has earned it. (The best post on record, 11,533 impressions, named BuildWright once at the end. A post that explained the product's features got 743.)
+- No repeating a post's core point within three weeks. Followers have already seen it.
 - No "Here are 5 things I learned..."
 - Never starts with "I" as the first word.
 - No hollow motivational language.
+
+**What the data shows (33 posts logged, Nov 2026):** stories travel, frameworks don't. The top four posts are all stories (11,533 / 3,139 / 2,529 / 2,194); no argument-led post broke 1,900. Surprising openers reach ~53% out-of-network; thesis openers ~30%. Comments are the gap: 6 across 13 Sep–Oct posts. Full log: `gtm/content/linkedin/_index.md`.
 
 **LinkedIn constraints:**
 - 150-250 words typical. Contrarian Reframes: 80-120. Build-in-Public: up to 350.

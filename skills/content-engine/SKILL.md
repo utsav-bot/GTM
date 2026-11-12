@@ -12,7 +12,7 @@ The content engine publishes to two distinct LinkedIn channels:
 | **BuildWright company page** | Blog posts, long-form thought leadership, product announcements, industry analysis. Links to full blog articles. | Company voice — authoritative but not corporate. Same principles as personal voice (no slop, no emoji, no performative openers) but written as "BuildWright" not "I/Srikanth". | 1-2 posts/week, aligned with blog publishing cadence |
 
 **Key distinctions:**
-- Personal profile posts never sell BuildWright. Company page posts can reference the product directly when sharing blog content.
+- Personal profile posts never walk through the product; at most one BuildWright mention, at the end, once the story has earned it. Company page posts can reference the product directly when sharing blog content.
 - Personal profile: no links in post body (LinkedIn suppresses). Company page: link to blog in comments or as article post type.
 - Company page posts should drive traffic to blog content. The post is a teaser/summary, not the full article.
 - Company page posts use "BuildWright" or "our team" as the subject, not "I" or "Srikanth."
@@ -239,16 +239,16 @@ The reference post for this tone is `gtm/content/linkedin/published/2026-06-25-f
 
 For a thesis post, this means: don't open with a framed claim and a citation. Open with the small concrete thing you saw or the plain thing you believe, say it in everyday words, and let the idea carry itself. The Investigation Tax is more persuasive told simply than argued formally.
 
-**Tone vs. content — two separate rules that work together.** There is a distinct guideline ("Drafting style — thesis over story") that governs *what* a post leads with: lead with the industry thesis, position through argument, not personal anecdote. That rule still holds and is about content. This Foundational Tone rule is about *how* the thesis is delivered. Reconcile them like this: **lead with the industry thesis, but convey it as a narrative, not as a published article or white paper.** A thesis post is a story or a plain spoken observation that happens to carry an argument — not a formal essay, not a research summary, not a citation-led brief. Thesis-first in substance, story-told in voice.
+**Story first (updated Nov 2026 on performance data).** The earlier guideline "thesis over story" is retired as the default. Lead with a story: a specific scene, person or event, Srikanth's own or borrowed, then let the thesis come out of it. The data: the four best posts on record are all stories (context/hospital 11,533, posting-the-shortlist 3,139, father-vs-founder 2,529, earning-trust 2,194). None of 13 argument-led posts in Sep–Oct 2026 passed 1,900. The thesis still matters; it just arrives inside the story, not before it.
 
 ### Voice DNA (extracted from Srikanth's published posts)
 
 **Structure — every post follows this arc:**
-1. Hook with a known reference, surprising claim, or concrete observation. Not "I've been thinking about..." — lead with the idea, not the thinker.
+1. Hook with a story by default: a specific scene, person or event. A surprising one-line claim ("Engineering is not one of them.") is the second choice. A thesis stated as the opening line is the exception. Not "I've been thinking about...".
 2. Introduce tension — a conversation, a pushback, a counterpoint. Someone else's voice that challenges or sharpens the idea. Name them. ("Gaurav Singh made a point that stopped me in my tracks.")
 3. Build through short paragraphs. One idea per paragraph. 1-3 sentences max per paragraph.
 4. Arrive at a reframe — the distinctly Srikanth take. This is the moment where the post earns its existence. ("Bots talking to bots is noise. Explainers talking to explainers builds knowledge.")
-5. Close with an open question. Not a CTA. Not "follow me." A genuine question that invites the reader to think. ("What will we do with it?")
+5. Close with a question the reader can answer from their own work, not a rhetorical one. Model: Pochadri's "I'd especially like to hear about failures that only showed up in production" (3 comments, more than any Srikanth post in Sep–Oct). Nothing after the question: drop the sign-off line when the post ends on one.
 
 **Sentence-level rules:**
 - Short sentences dominate. Rarely more than 15 words.
@@ -274,10 +274,12 @@ Apply this principle across every dimension of the post:
 **What Srikanth NEVER does:**
 - No emoji. Zero.
 - No "I'm excited to share" / "I'm thrilled" / "Grateful for" / any LinkedIn performative opener.
-- No bullet-point listicles. If there's a list, it's woven into prose.
+- No bullet-point or numbered listicles. If there's a list, it's woven into prose. The three numbered-list posts of Sep–Oct 2026 were the three weakest (503, 704, 861 impressions) and the most in-network (65–76%).
 - No hashtag spam. Maximum 3-4 hashtags at the very end, if any.
 - No "follow me for more" / "like if you agree" / engagement bait.
-- No selling BuildWright in the post body. Ever. The post sells a way of thinking. The profile and the DMs sell the product.
+- No product walkthroughs. At most one BuildWright mention, at the end, after the story has earned it. The best post on record named BuildWright once at the end (11,533 impressions); posts naming it throughout did fine (1,271 and 1,318); the post that explained the product's evidence grades did poorly (743). The mention isn't the problem. The explainer is.
+- No repeating a post's core point within three weeks. Two Sep–Oct posts that restated the previous week's point both landed low (861, 932).
+- No links in the post body, including news-reaction posts. Lead with Srikanth's own claim, not someone else's headline, and put the link in the comments.
 - No "Here are 5 things I learned about..." format.
 - No "Thread:" or "A thread on..." framing.
 - No hollow motivational language. No "hustle" / "grind" / "blessed" / "journey."

@@ -9,7 +9,7 @@ Ready-to-use opening lines for LinkedIn posts (and X), taken from real customer 
 - Voice rules from `CLAUDE.md` apply: no em dashes, short sentences, don't start with "I", no selling BuildWright in the body.
 - When a hook is used, set its status to `used`, add the post file, and mark the matching angle in `gtm/content/repositories/ideas/_index.md`.
 
-Status: `fresh` (unused), `used`, `exhausted`.
+Status: `fresh` (unused), `used`, `exhausted`. Format: story, bold claim, argument, list. Stories travel furthest; see the ranking at the end.
 
 ---
 
@@ -179,10 +179,30 @@ Related angles already in `ideas/_index.md`: "director with Claude", "config tab
 
 ---
 
-## Strongest five to start with
+## From founder experience and industry history
 
-1. **#1 Twenty out of a hundred**, with #2 as the reframe. A concrete ratio, measured by the team itself.
-2. **#7 "It still relies on us to construct the prompt."** Contrarian and current: every engineering team is using Claude this way.
-3. **#3 An afternoon and nine weeks.** A cold reader feels it at once.
-4. **#12 The demo they didn't like.** A build-in-public origin story in the plain storytelling voice.
-5. **#17 "What are you hiding?"** The RCA as a trust problem, from the person who lives it.
+### 26. The server that called its vendor
+**Hook:** In the 1990s, a broken server would call its vendor before the customer even noticed. Enterprise software never got that.
+**Reframe:** Phone-home diagnostics worked because hardware failures look the same everywhere. Configured software never got it because every failure depends on one customer's setup, data and version. A system that can read that setup can finally do what the server did: find the problem before anyone files a ticket.
+**Pillar:** Contrarian Reframe · **Format:** story · **Status:** fresh
+**Note:** Used once as a supporting point inside the numbered three-problems post (2026-10-14, 704 impressions). Never as the opener. Lead with it this time.
+
+---
+
+## Use these first (ranked 2026-11-12 on performance data)
+
+Stories are the only format that has broken past ~1,900 impressions (see `gtm/content/linkedin/_index.md`). Pick from the story-shaped hooks first, then the bold claims.
+
+**Stories**
+1. **#12 The demo they didn't like.** An origin story told in order: the demo, the VP's redirect, what changed.
+2. **#26 The server that called its vendor.** Industry history with a clear before and after.
+3. **#3 An afternoon and nine weeks.** A single ticket's journey from fix to customer.
+4. **#11 The person who apologises.** A frontline engineer owning an apology without the evidence.
+5. **#10 The deal we lost.** Honest, unflattering, and the lesson is the ICP.
+
+**Bold claims (second choice)**
+6. **#1 Twenty out of a hundred**, with #2 as the reframe.
+7. **#7 "It still relies on us to construct the prompt."**
+8. **#17 "What are you hiding?"**
+
+**Close every one of them on a question the reader can answer from their own work**, with nothing after it. For example, after #3: "What's the longest a fix of yours sat waiting for a release?"
