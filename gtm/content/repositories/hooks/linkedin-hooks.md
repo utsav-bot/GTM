@@ -132,7 +132,7 @@ Legacy applicant-tracking product, 50+ repos, ~250 configuration settings, engin
 ### 19. A case is still a case
 **Hook:** A case handled by an AI agent is still a case your company handled.
 **Reframe:** Deflection moves the work. It doesn't move the accountability. If the agent is wrong, the customer blames the vendor, not the bot.
-**Pillar:** Contrarian Reframe · **Status:** fresh
+**Pillar:** Contrarian Reframe · **Status:** used (2026-09-22, `linkedin/published/2026-09-22-cases-closed-is-outdated.md`, as the second line rather than the opener)
 
 ### 20. Start at step eight
 **Hook:** The customer already did steps one to seven. Support makes them do it again.
