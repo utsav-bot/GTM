@@ -7,7 +7,50 @@ rules_applied: story-first, one BuildWright mention max at the end, close on an 
 status: draft
 ---
 
-DRAFT A v2 (founder revision: percentages only, build vs buy woven in)
+DRAFT A v3 (corrected after the AI DevCon context-engineering talk, 2026-11-12)
+Pillar: Investigation Tax
+Format: story (a scene from the call)
+What changed from v2: "every session starts from zero" is no longer accurate. Coding assistants now carry memory between sessions (project files like CLAUDE.md, memory tools). The real gap is what that memory holds (the codebase, not each customer's setup) and that keeping memory right in production is the hard part (staleness, one customer's quirk learned as a rule for everyone). The build-vs-buy line now says that: writing memory is easy, keeping it right isn't.
+
+---
+
+LINKEDIN VERSION:
+
+An engineering leader shared their screen on a call last week and walked us through their escalations.
+
+Every ticket that reached engineering was investigated by an engineer. 100% of them.
+
+Only 20% needed a code change.
+
+The other 80% turned out to be configuration, data or a question. An engineer still had to dig through each one to find that out.
+
+Their product has hundreds of settings, and each one combines with user privileges. So every ticket starts the same way. Someone opens the database and works out who the user is, what they're allowed to do and what's switched on for them.
+
+The team did the sensible thing. They gave their engineers an AI coding assistant and pointed it at the tickets.
+
+It helps with the code. It doesn't help with the 80%.
+
+It has never seen production. It doesn't know how this customer is set up, or that the same symptom had a different cause at the customer next door. Whatever it remembers between sessions is what someone wrote down for it about the codebase. Nobody writes down which setting broke which customer last Tuesday.
+
+A team could build that memory. Writing it is the easy part. Keeping it right is the hard part. Entries go stale when the code changes. One customer's quirk gets learned as a rule for everyone.
+
+That's what BuildWright is built to hold, one customer at a time.
+
+How many of last month's escalations to your engineers needed no code at all?
+
+Recommended posting time: Tuesday 8:30 AM IST
+
+---
+
+X VERSION:
+
+Every escalated ticket gets an engineer. Only 20% need code.
+
+The AI coding assistant remembers the codebase. It doesn't remember which setting broke which customer, and keeping that memory right is the hard part.
+
+---
+
+DRAFT A v2 (superseded: "every session starts from zero" is outdated)
 Pillar: Investigation Tax
 Format: story (a scene from the call)
 Hook strength: a screen-share moment and a split a VP Engineering will check against their own queue. The build-vs-buy point arrives as respect for what the team did, then what it can't do.
