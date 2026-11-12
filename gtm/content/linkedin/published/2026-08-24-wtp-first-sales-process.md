@@ -36,7 +36,8 @@ note: |
   Pain on Monday; this ran Build-in-Public instead. The practitioner-pain draft written
   for that slot (drafts/2026-08-24-practitioner-pain-monday.md) went unused.
   RESOLVED 2026-11-12: the live post opens with "As we're creating BuildWright". The
-  "Enterprise customers always want proof..." line and the gap are not in the live post.
+  "Enterprise customers always want proof..." line belongs to a separate post,
+  published/2026-08-22-five-minute-demo.md (part 1 of the series).
   Body transcribed from two founder screenshots. The opening line is confirmed from the
   post analytics preview. What sits BETWEEN that line and "As we're creating BuildWright"
   is still unverified — the analytics preview truncates after the first paragraph, and
