@@ -101,6 +101,8 @@ gtm/content/
 │   ├── ideas/
 │   │   ├── _index.md              # Catalog: idea name, source, status (fresh/used/exhausted), linked pillars
 │   │   └── [concept-slug].md      # Single idea: thesis, source, key quotes, post angles not yet used
+│   ├── hooks/
+│   │   └── linkedin-hooks.md      # Opening lines from customer/prospect calls: hook, reframe, pillar, status, cautions
 │   ├── signals/
 │   │   ├── _index.md              # Rolling log: date, source, topic, signal strength, used-in-post link
 │   │   ├── daily/
@@ -538,6 +540,7 @@ During daily research, the agent may encounter high-quality sources not yet on t
 1. Read today's research brief from Signal Repository (Section 5 output).
 2. Check the pillar rotation schedule (below) — which pillar is today?
 3. **Signal Finder:** Select the strongest research item that fits today's pillar, or choose an angle from the pillar's ready-to-draft list. Cross-check against `gtm/content/repositories/ideas/_index.md` to avoid repeating angles.
+   - **Hook:** check `gtm/content/repositories/hooks/linkedin-hooks.md` for a `fresh` hook that fits the pillar and angle before writing a new one. Follow its caution line (anonymise, round prospect numbers, ask before verbatim quotes).
 4. **Reframing:** Match the signal with an original idea from the Idea Repository. What depth can you add that the audience hasn't heard?
 5. **Voice Styling:** Review any relevant entries in the Voice Repository for technique inspiration.
 6. **Brand Filter:** Compose 2-3 draft options using the voice guide (Section 3). Run the voice check on each draft.
@@ -621,6 +624,7 @@ COMPANY PAGE VERSION (if blog post):
    - X posts: `gtm/content/x/published/YYYY-MM-DD-slug.md`
 2. Update the corresponding platform `_index.md` files.
 3. Mark the used angle in `gtm/content/repositories/ideas/_index.md` as used (with date and post link).
+4. If the post used a hook from `gtm/content/repositories/hooks/linkedin-hooks.md`, set its status to `used` with the date and post link.
 
 ---
 
