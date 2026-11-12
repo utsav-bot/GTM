@@ -2,7 +2,7 @@
 date: 2026-11-12
 source: AI DevCon talk on context engineering and memory, Lamis Mukta (Member of Technical Staff, Applied AI, Anthropic)
 type: third-party talk, transcript shared by Srikanth
-note: Quotes below are verbatim from the speech-to-text transcript. The transcript ends before the talk's final section on "dreaming" (offline consolidation toward continual learning).
+note: Quotes below are verbatim from the speech-to-text transcript (~2,770 words). This file holds key quotes and a summary, not the full transcript. The talk's agenda promises a final section on continual learning and "a paradigm called dreaming", but the transcript ends after the production-results section ("this works very symbiotically") without covering it. Whether the talk skipped it or the transcript was cut is unknown.
 ---
 
 # Context engineering and memory in production — Lamis Mukta, Anthropic (AI DevCon)
