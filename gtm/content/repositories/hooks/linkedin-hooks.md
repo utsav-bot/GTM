@@ -137,7 +137,7 @@ Legacy applicant-tracking product, 50+ repos, ~250 configuration settings, engin
 ### 20. Start at step eight
 **Hook:** The customer already did steps one to seven. Support makes them do it again.
 **Reframe:** "We start at step eight, make sure they understood step eight, and do nine and ten." Context handoff is a customer experience problem, not an internal process one.
-**Pillar:** Practitioner Pain · **Status:** fresh
+**Pillar:** Practitioner Pain · **Status:** used (2026-10-14, `linkedin/published/2026-10-14-three-problems-in-enterprise-support.md`, as a supporting line in point 3)
 
 ### 21. If we delight, they grow
 **Hook:** "If we delight, they grow. If we don't, they go." The best one-line support strategy I've heard this year.
