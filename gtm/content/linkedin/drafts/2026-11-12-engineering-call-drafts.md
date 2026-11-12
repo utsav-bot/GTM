@@ -1,7 +1,7 @@
 ---
 date: 2026-11-12
 platform: linkedin + x
-source: BrassRing engineering call, 2026-11-06 (docs/customer/BrassRing/calls/reviews/2026-11-06-engineering-team-call.md). Anonymised: no company, no names.
+source: BrassRing engineering call, 2026-11-06 (summary in docs/customer/customer-summaries.md). Anonymised: no company, no names.
 hooks: #1 + #2 (Draft A), #3 (Draft B), #4 (Draft C)
 rules_applied: story-first, one BuildWright mention max at the end, close on an answerable question with nothing after it, no lists, no links
 status: draft
@@ -167,5 +167,5 @@ ACCURACY CHECK
 - The AI tool is described, not named (the team uses Claude Code).
 
 CAUTION
-- Hari will recognise his own numbers (Draft A) and release process (Draft B). A one-line heads-up before posting keeps the relationship clean.
+- The prospect's VP Product Engineering will recognise their own numbers (Draft A) and release process (Draft B). A one-line heads-up before posting keeps the relationship clean.
 - Draft C admits a weak moment from the call. It's written as "our first answer", not about Pochadri.
