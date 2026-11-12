@@ -1,6 +1,6 @@
 ---
 date: 2026-09-02
-date_note: approximate. Logged 2026-11-12 from a screenshot where LinkedIn showed "2mo". The draft is dated 2026-09-02; confirm the exact posting date.
+date_note: approximate (LinkedIn showed "2mo" on 2026-11-12). Exact date not needed.
 platform: linkedin
 pillar: contrarian-reframe
 angle: support-role-unlock
