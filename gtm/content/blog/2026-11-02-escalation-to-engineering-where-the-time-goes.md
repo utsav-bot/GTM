@@ -5,7 +5,8 @@ author: Srikanth Gaddam, Founder at BuildWright
 date: 2026-11-02
 target_persona: VP Customer Support, VP Engineering
 seo_keywords: zendesk escalation to engineering, servicenow jira escalation, support to engineering handoff, escalated ticket resolution time, L3 escalation process
-status: draft
+status: published
+published: 2026-11-11 (LinkedIn article on Srikanth's profile; see gtm/content/linkedin/published/2026-11-11-escalations-article-share.md)
 ---
 # Zendesk and ServiceNow Escalations to Engineering: Where the Time Goes
 
