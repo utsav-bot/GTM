@@ -11,7 +11,7 @@ A SaaS go-to-market content engine for **BuildWright** — a product that solves
 ```
 docs/          → Source truth (product thesis, customer research, competitive intel, forums)
 gtm/           → All generated output artifacts
-  content/     → LinkedIn (personal + company page), X, blog posts + content repositories (signals, ideas, creators, voice)
+  content/     → LinkedIn (personal + company page), X, blog posts + content repositories (signals, ideas, hooks, creators, voice)
   positioning/ → ICP, personas, messaging frameworks
   sales_enablement/ → Battle cards, solution briefs, objection handling
   campaigns/   → Landing pages, email sequences, ads
@@ -66,6 +66,7 @@ When running the content engine (`skills/content-engine/SKILL.md`), these rules 
 - `gtm/content/repositories/signals/_index.md` — rolling signal log
 - `gtm/content/repositories/signals/daily/YYYY-MM-DD.md` — daily research brief
 - `gtm/content/repositories/ideas/_index.md` — angle catalog with used/fresh/exhausted status
+- `gtm/content/repositories/hooks/linkedin-hooks.md` — opening lines from customer and prospect calls, with reframe, pillar and status; pick from here before writing a new hook, and mark a hook `used` once published
 - `gtm/content/linkedin/_index.md` — Srikanth's personal profile post log with engagement tiers
 - `gtm/content/linkedin-company/_index.md` — BuildWright company page post log (primarily blog shares)
 - `gtm/content/x/_index.md` — same for X
@@ -181,7 +182,7 @@ After all drafts, state which is strongest and one specific reason why.
    - Company page: `gtm/content/linkedin-company/published/YYYY-MM-DD-slug.md`
    - X: `gtm/content/x/published/YYYY-MM-DD-slug.md`
 2. Update the corresponding platform `_index.md` files.
-3. Mark the angle as `used` in `gtm/content/repositories/ideas/_index.md`.
+3. Mark the angle as `used` in `gtm/content/repositories/ideas/_index.md`, and the hook as `used` in `gtm/content/repositories/hooks/linkedin-hooks.md` if one was used.
 
 ---
 
