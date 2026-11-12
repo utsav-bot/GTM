@@ -1,6 +1,6 @@
 # Customer and Prospect Summaries
 
-Status as of 2026-11-05. One summary per account. Call transcripts, email trails, commercial terms and pricing are kept in the internal repo and are not included here.
+Status as of 2026-11-12. One summary per account. Call transcripts, email trails, commercial terms and pricing are kept in the internal repo and are not included here.
 
 Confidential. Shared under NDA. Do not contact anyone named here without checking with Srikanth first.
 
@@ -11,6 +11,7 @@ Confidential. Shared under NDA. Do not contact anyone named here without checkin
 | Company | What they sell | Stage | Main contact (role) |
 |---|---|---|---|
 | Unilog | B2B e-commerce portals for distributors | Customer, pilot live | CPTO; Director, Professional Services |
+| BrassRing | Applicant tracking and onboarding software for enterprises | Discovery and demo done, trial being discussed | VP Product Engineering |
 | HighRadius | Order-to-cash and treasury software for F500 finance teams | Design partner, two pilot tracks, both stalled | VP Engineering (R2R); VP Customer Operations (Collections) |
 | Model N | Revenue management software for life sciences and high tech | Inbound prospect, gone quiet | VP Global Customer Support, Life Sciences |
 | Maxima | AI-native accounting automation | Closed-lost (Oct 2026) | Deployment team |
@@ -47,6 +48,26 @@ Confidential. Shared under NDA. Do not contact anyone named here without checkin
 **Results so far.** About 40% of diagnoses were accepted in the first four weeks. The pilot crossed the 70% gate on 2026-10-08, across a few hundred tickets. There is no investigation-time baseline yet, so don't claim time saved. Unilog is already asking for code fixes (pull requests). BuildWright is holding off until diagnosis accuracy is solid.
 
 **Naming.** Unilog can't be named publicly yet. Use "a B2B commerce platform for distributors" in external material until naming rights are confirmed.
+
+---
+
+## BrassRing — trial being discussed
+
+**Company.** Applicant tracking (recruiter and candidate facing) and onboarding software for large enterprises. A legacy product: 50+ repositories, Java, SOAP, multi-tenant databases. Owned by Signal Labs since July 2026. Engineering is run by an outsourced engineering firm.
+
+**How it started.** Srikanth met the VP Product Engineering and the Signal Labs CEO in person at a Signal Labs event on 29 October. The VP asked for a pilot discussion and brought five of his engineers to the call on 6 November.
+
+**How support runs.** Clients raise tickets in Microsoft Dynamics. The Global Support Center handles L1, mostly configuration and how-to questions. Escalations go to an engineering queue, and code fixes become Azure Boards tickets. Four-week sprints, then about five weeks of QA and staging soak before a fix reaches production.
+
+**Numbers (rough, period not stated).** About 336 tickets reached support, about 100 went to engineering, and about 20 needed a code fix. So roughly 80% of what engineering sees is not a code fix.
+
+**The pain, in their words.** About 250 configuration settings combined with user privileges. Every ticket means pulling the user, their privileges and their settings from the database. Knowledge is split across engineers. A second pain is regressions: a fix in one place breaks another because of settings combinations they can't test exhaustively.
+
+**AI today.** Engineers use Claude Code connected to Azure Boards. It sees code and schema only, with no production data and no customer configuration context. They validate every step by hand. That gap is the BuildWright wedge, and they described it themselves.
+
+**Their questions.** Production database access, PII handling, hosting (they want it inside their own infrastructure), how accuracy and hallucinations are shown, and whether the user is support (who can't validate an engineering diagnosis) or engineering.
+
+**Status.** The VP asked for the recording and for documentation, and asked how they can try it. Options offered: a sandbox, or a deployment inside their Azure. Next: a follow-up with trial options and a security note, scoped to engineering escalations for one or two of their customers. Still unknown: hours per escalated ticket, team sizes, and whether the VP or Signal Labs approves a pilot.
 
 ---
 
@@ -150,7 +171,7 @@ Conga (Director, Technical Support), ServiceTitan (Director, Global Support and 
 
 ## Patterns across accounts
 
-- **Warm paths convert, cold ones don't.** Unilog, HighRadius and Model N all came through a relationship or a personal introduction. Cold LinkedIn and founder outreach has produced no meetings.
+- **Warm paths convert, cold ones don't.** Unilog, HighRadius, Model N and BrassRing all came through a relationship or a personal introduction. Cold LinkedIn and founder outreach has produced no meetings.
 - **Scenes beat capability claims.** A situation the buyer recognises from their own chair gets replies. Feature arguments get silence.
 - **Hand the scope to the operator.** Asking Unilog's champion "what's the bare minimum you need to evaluate in 90 days? You scope it" brought back the scope, the metrics and the buying process.
 - **When a prospect admits a weakness in their own solution, ask about it.** Ask where it fails before saying it works.
