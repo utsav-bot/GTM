@@ -5,18 +5,26 @@ pillar: build-in-public
 angle: wtp-first-sales-process-closing-on-paid-pilot
 research_source: founder dictation (2026-08-23 session), memory feedback_paid_pilot_authority_argument, decision 2026-08-17-unilog-pilot-pricing-settled
 status: published
-impressions: 1169
-members_reached: 635
-in_network: 56
-out_of_network: 44
-profile_viewers: 7
-followers_gained: 1
-engagements: 13
-engagement_rate: 1.11
+impressions: 1434
+members_reached: 795
+in_network: 62%
+out_of_network: 38%
+profile_viewers: 11
+followers_gained: 0
+reactions: 18
+comments: 2
+reposts: 0
+saves: 0
+sends: 0
+engagements: 20
+engagement_rate: 1.39%
 icp_engagers: 1
-performance_tier: pending
-transcription: opening line confirmed, gap unverified
+performance_tier: average
+metrics_as_of: 2026-11-12
+transcription: confirmed from full live-post screenshot 2026-11-12
 metrics_note: |
+  Final read (post analytics, 2026-11-12): 1,434 impressions, 795 reached, 62% in-network,
+  18 reactions, 2 comments, 11 profile viewers, 0 followers. Earlier reads below.
   Two reads. First read (founder screenshot, ~same day): 533 impressions, 12 reactions,
   1 comment. Second read (post analytics, 2026-08-26, 2 days after posting): 1,169
   impressions, 635 members reached, 56% in-network / 44% out-of-network, 7 profile
@@ -27,6 +35,8 @@ note: |
   Published Monday 2026-08-24, taking the Monday slot. Pillar rotation puts Practitioner
   Pain on Monday; this ran Build-in-Public instead. The practitioner-pain draft written
   for that slot (drafts/2026-08-24-practitioner-pain-monday.md) went unused.
+  RESOLVED 2026-11-12: the live post opens with "As we're creating BuildWright". The
+  "Enterprise customers always want proof..." line and the gap are not in the live post.
   Body transcribed from two founder screenshots. The opening line is confirmed from the
   post analytics preview. What sits BETWEEN that line and "As we're creating BuildWright"
   is still unverified — the analytics preview truncates after the first paragraph, and
@@ -43,10 +53,6 @@ note: |
     Draft C of that same file was the unused paid-pilot draft; the follow-up is now
     drafted at drafts/2026-08-26-paid-pilot-authority.md.
 ---
-
-Enterprise customers always want proof before they buy, so we deliver it with a 5 minute demo.
-
-[GAP UNVERIFIED — see note. Draft A carried three further paragraphs here.]
 
 As we're creating BuildWright, Pochadri Ariga and I made one rule. With every customer, find out what they're willing to pay as early as possible (without talking about money).
 
